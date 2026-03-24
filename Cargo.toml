@@ -1,0 +1,14 @@
+[package]
+name = "cvmotion"
+version = "1.0.0"
+authors = ["Casper <CasualX@users.noreply.github.com>"]
+edition = "2024"
+
+description = "A Motion Scripting Toolkit for Graphics Maths"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# cvmath = { path = "../cvmath" }
+cvmath = { git = "https://github.com/CasualX/cvmath" }
